@@ -1,0 +1,51 @@
+=========================================
+ COMPILADOR EDUCATIVO PYTHON
+=========================================
+
+REQUISITO UNICO: tener Python 3 instalado.
+Descargalo en: https://www.python.org/downloads/
+(Al instalar en Windows, marca "Add Python to PATH")
+
+-----------------------------------------
+COMO EJECUTAR
+-----------------------------------------
+
+  Windows:
+    Doble clic en  run.bat
+
+  Linux / macOS:
+    Abrir terminal en esta carpeta y ejecutar:
+      chmod +x run.sh
+      ./run.sh
+
+La primera vez instalara las dependencias automaticamente
+(PyQt5 y PLY). Las siguientes veces arranca de inmediato.
+
+-----------------------------------------
+ABRIR EN VS CODE
+-----------------------------------------
+
+  Abre VS Code y selecciona:
+    Archivo → Abrir Carpeta → esta carpeta
+
+  Extensiones recomendadas:
+    - Python (Microsoft)
+    - Pylance
+
+-----------------------------------------
+ESTRUCTURA DEL PROYECTO
+-----------------------------------------
+
+  main.py            Punto de entrada
+  compiler/          Motor del compilador
+    lexer.py           Analisis lexico  (PLY lex)
+    parser.py          Analisis sintactico (PLY yacc / LALR)
+    semantic.py        Analisis semantico
+    codegen.py         Generacion de codigo intermedio
+    optimizer.py       Optimizador (peephole)
+    objeto.py          Generacion de codigo objeto x86
+  ui/                Interfaz grafica (PyQt5)
+  assets/            Imagenes e iconos
+  requirements.txt   Dependencias
+
+=========================================
